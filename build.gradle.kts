@@ -11,7 +11,7 @@ application {
     mainClass.set("no.nav.dagpenger.doh.AppKt")
 }
 
-val slackClientVersion = "1.59.0"
+val slackClientVersion = "1.60.0"
 
 dependencies {
     implementation(kotlin("stdlib"))
